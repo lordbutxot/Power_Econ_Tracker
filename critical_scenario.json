@@ -1,0 +1,38 @@
+{
+  "power": {
+    "generation": 500,
+    "consumption": 650,
+    "capacity": 800
+  },
+  "economy": {
+    "resources": {
+      "gold": 50,
+      "food": 100,
+      "materials": 80
+    },
+    "production": {
+      "gold": 80,
+      "food": 120,
+      "materials": 60
+    },
+    "consumption": {
+      "gold": 100,
+      "food": 150,
+      "materials": 90
+    }
+  },
+  "growth": {
+    "population": 5000,
+    "growth_rate": -2.5,
+    "expansion_points": 0
+  },
+  "military": {
+    "units": {
+      "infantry": 50,
+      "cavalry": 20,
+      "archers": 30
+    },
+    "total_power": 450,
+    "maintenance_cost": 120
+  }
+}
